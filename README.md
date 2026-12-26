@@ -44,4 +44,10 @@ To remove the app: turn off **Start with Windows**, delete the markers in the me
 
 Run `build.ps1`. It uses the C# compiler that is already part of Windows.
 
-Not affiliated with SISR, its author, or Valve. License: MIT.
+## Credits
+
+Big thanks to [Alia5](https://github.com/Alia5) for [SISR](https://github.com/Alia5/SISR). SISR does all the real controller work, this app only starts and stops it. Its source code showed how to add shortcuts to Steam and how to close SISR cleanly. No SISR files are included here.
+
+SISR Auto is not affiliated with SISR, its author, or Valve. Game covers belong to their owners. They are not part of this project, the app downloads them from the Steam store on your PC.
+
+License: MIT
